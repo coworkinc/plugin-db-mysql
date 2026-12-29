@@ -1,3 +1,3 @@
 import { definePlugin } from "@mailflare/plugin-sdk";
 
-export default definePlugin({ id: "db-mysql", version: "1.0.1", mailflare: ">=0.1.0", name: "MySQL", capabilities: [] });
+export default definePlugin({ id: "db-mysql", version: "1.0.2", mailflare: ">=0.1.0", name: "MySQL", capabilities: [] });
